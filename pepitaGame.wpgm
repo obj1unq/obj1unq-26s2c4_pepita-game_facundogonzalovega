@@ -18,7 +18,9 @@ program PepitaGame {
 	game.addVisual(silvestre)
 	game.addVisual(manzana)
 	game.addVisual(alpiste)
-	game.addVisual(muro)
+	game.addVisual(muroUno)
+	game.addVisual(muroDos)
+	game.addVisual(muroTres)
 	game.addVisual(pepita)
 	
 	//Este mensaje limpia todos los objetos del tablero, on collides, asignacion de tecla, etc.
