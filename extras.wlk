@@ -55,7 +55,7 @@ object silvestre{
         return true
     }
 }
-
+/*
 object manzana {
     const property image = "manzana.png"
     const property position = game.at(5, 5)
@@ -93,7 +93,7 @@ object alpiste {
         return true
     }
 }
-
+*/
 object muro {
     const property image = "muro.png"
     const property position = game.at(4, 3)
@@ -105,3 +105,13 @@ object muro {
     method chocar(ave){ 
     }
 }
+
+class Comida {
+    const property image
+    const property position
+    const property energia
+
+}
+
+const manzana = new Comida(image="manzana.png", position=game.at(5, 5), energia=100)
+const alpiste = new Comida(image="alpiste.png", position=game.at(8, 3), energia=50)

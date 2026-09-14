@@ -42,7 +42,7 @@ object pepita {
 	}
 
 	method energiaQueGastaAlVolar(distancia) {
-		return 10 + distancia/10
+		return 9 + distancia/10
   	}
 	
 

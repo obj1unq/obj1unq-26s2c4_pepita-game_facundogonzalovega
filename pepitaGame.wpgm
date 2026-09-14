@@ -21,7 +21,6 @@ program PepitaGame {
 	game.addVisual(muro)
 	game.addVisual(pepita)
 	
-	
 	//Este mensaje limpia todos los objetos del tablero, on collides, asignacion de tecla, etc.
 	//game.clear()
 
@@ -39,6 +38,5 @@ program PepitaGame {
 	//game.onCollideDo(pepita,{ entidad => pepita.colisionar(entidad) })
 	game.onCollideDo(pepita,{ entidad => entidad.chocar(pepita) })
 	//game.onTick(1000, "gravedad pepita", {pepita.caer()})
-
 	game.start()
 }
